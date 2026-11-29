@@ -6,6 +6,12 @@
 
 A company contacted its customers through two different marketing channels. We wanted to know which channel actually gets more people to buy. The catch was that we didn't know the outcome for about 1 in 8 customers, so we had to answer the question without pretending that missing data wasn't there.
 
+<p align="center">
+  <img src="images/1-missing-data.png" alt="1 in 3 Channel B results was missing, compared with 10% for Channel A" width="45%">
+  &nbsp;
+  <img src="images/2-result.png" alt="Out of 100 customers, 5 buy through Channel A and 11 through Channel B" width="45%">
+</p>
+
 ---
 
 ## The business question
