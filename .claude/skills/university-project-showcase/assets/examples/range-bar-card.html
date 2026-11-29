@@ -1,0 +1,63 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../base.css"><style>
+.chart{position:relative;margin-left:60px;margin-right:70px}
+.rrow{margin-bottom:40px}
+.rname{font-size:32px;font-weight:600;margin-bottom:42px;margin-left:-60px}
+.rtrack{position:relative;height:40px}
+.rtrack::before{content:"";position:absolute;left:0;right:0;top:50%;height:2px;background:var(--grid)}
+.range{position:absolute;top:0;height:40px;border-radius:6px}
+.dot{position:absolute;top:50%;width:30px;height:30px;border-radius:50%;transform:translate(-50%,-50%);box-shadow:0 0 0 4px #fff}
+.end{position:absolute;top:50%;font-size:27px;font-weight:600;color:var(--ink)}
+.obs{position:absolute;bottom:100%;margin-bottom:12px;transform:translateX(-12px);font-size:25px;color:var(--ink2);white-space:nowrap}
+.overlap{position:absolute;top:-6px;bottom:118px;left:20.222%;width:calc(33.111% - 20.222%);background:repeating-linear-gradient(135deg,rgba(25,25,25,.06) 0 8px,transparent 8px 16px);border-left:2px dashed var(--base);border-right:2px dashed var(--base)}
+.olabX{position:absolute;top:-46px;left:calc(33.111% + 16px);font-size:25px;font-weight:600;color:var(--ink);white-space:nowrap}
+.axis{position:relative;height:30px;border-top:2px solid var(--base);margin-top:-6px}
+.axis span{position:absolute;top:8px;transform:translateX(-50%);font-size:22px;color:var(--ink2)}
+.second{margin-top:30px;padding-top:30px;border-top:2px solid var(--grid)}
+.second h3{font-size:34px;font-weight:700;line-height:1.2}
+.vs{display:flex;align-items:center;gap:32px;margin-top:22px}
+.num{font-size:66px;font-weight:780;letter-spacing:-.02em;line-height:1}
+.num small{display:block;font-size:24px;font-weight:500;color:var(--ink2);letter-spacing:0;margin-top:10px;line-height:1.3}
+.arrow{font-size:56px;color:var(--ink2)}
+.why{font-size:25px;line-height:1.4;color:var(--ink2);margin-top:22px}
+.olab{margin-top:30px;margin-left:-60px;font-size:25px;color:var(--ink2);display:flex;align-items:center;gap:14px}
+.olab i{flex:none;width:34px;height:24px;border:2px dashed var(--base);background:repeating-linear-gradient(135deg,rgba(25,25,25,.10) 0 6px,transparent 6px 12px)}
+.olab b{color:var(--ink);font-weight:600}
+.body{justify-content:flex-start;padding-top:40px}
+</style></head><body><div class="card">
+<div class="kicker">Why we couldn't just drop them</div>
+<h1>The raw data couldn't pick a winner</h1>
+<p class="sub">With no assumptions about the 1,407 unknowns, each channel's true rate could be anywhere in its range.</p>
+<div class="body">
+ <div class="chart">
+  <div class="overlap"></div>
+  <div class="rrow"><div class="rname">Channel A</div>
+<div class="rtrack">
+ <div class="range" style="left:11.556%;width:calc(33.111% - 11.556%);background:rgba(37,125,224,.28)"></div>
+ <span class="end" style="left:11.556%;transform:translate(-100%,-50%);padding-right:14px">5.2%</span>
+ <span class="end" style="left:33.111%;transform:translate(0,-50%);padding-left:14px">14.9%</span>
+ <div class="dot" style="left:12.667%;background:var(--a)"></div>
+ <span class="obs" style="left:12.667%">observed 5.7%</span>
+</div></div>
+  <div class="rrow"><div class="rname">Channel B</div>
+<div class="rtrack">
+ <div class="range" style="left:20.222%;width:calc(91.333% - 20.222%);background:rgba(244,114,48,.30)"></div>
+ <span class="end" style="left:20.222%;transform:translate(-100%,-50%);padding-right:14px">9.1%</span>
+ <span class="end" style="left:91.333%;transform:translate(0,-50%);padding-left:14px">41.1%</span>
+ <div class="dot" style="left:29.556%;background:var(--b)"></div>
+ <span class="obs" style="left:29.556%">observed 13.3%</span>
+</div></div>
+  <div class="axis"><span style="left:0.000%">0%</span><span style="left:22.222%">10%</span><span style="left:44.444%">20%</span><span style="left:66.667%">30%</span><span style="left:88.889%">40%</span></div>
+  <div class="olab"><i></i><span><b>Overlap zone:</b> B isn't guaranteed to beat A</span></div>
+ </div>
+ <div class="second">
+  <h3>And the missing ones bought more than those we saw</h3>
+  <div class="vs">
+   <div class="num" style="color:var(--ink)">5.7%<small>of the Channel A customers<br>we could see bought</small></div>
+   <div class="arrow">→</div>
+   <div class="num">11.9%<small>of the missing ones would have,<br>estimated by multiple imputation</small></div>
+  </div>
+  <p class="why">Many had said yes to a past campaign. Dropping them still picked the right winner, but undercounted buyers.</p>
+ </div>
+</div>
+<div class="foot"><span>Range ends: every unknown treated as a non-buyer (low) or a buyer (high).</span><span>2 / 3</span></div>
+</div></body></html>
