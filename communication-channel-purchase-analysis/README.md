@@ -7,9 +7,9 @@
 A company contacted its customers through two different marketing channels. We wanted to know which channel actually gets more people to buy. The catch was that we didn't know the outcome for about 1 in 8 customers, so we had to answer the question without pretending that missing data wasn't there.
 
 <p align="center">
-  <img src="images/1-missing-data.png" alt="1 in 3 Channel B results was missing, compared with 10% for Channel A" width="45%">
-  &nbsp;
-  <img src="images/2-result.png" alt="Out of 100 customers, 5 buy through Channel A and 11 through Channel B" width="45%">
+  <img src="images/1-missing-data.png" alt="1 in 3 Channel B results was missing, compared with 10% for Channel A" width="32%">
+  <img src="images/2-why-not-drop.png" alt="Without assumptions, the possible purchase rates of Channel A (5.2–14.9%) and Channel B (9.1–41.1%) overlap; missing Channel A customers bought at an estimated 11.9% vs 5.7% observed" width="32%">
+  <img src="images/3-result.png" alt="Out of 100 customers, 5 buy through Channel A and 11 through Channel B" width="32%">
 </p>
 
 ---
@@ -39,6 +39,9 @@ If you just delete the incomplete rows (the shortcut most people take), you thro
 **2. The groups weren't comparable.**
 Customers were assigned at random, but Channel B still ended up with older customers (48 vs 40 on average) and fewer people with a housing loan. Both of those traits go with buying more. So part of Channel B's raw advantage might come from *who* was in the group, not from the channel itself.
 
+**3. The raw data alone couldn't settle the question.**
+Suppose you make no assumptions about the unknown customers: every one of them could be a buyer or a non-buyer. Then the true purchase rate could be anywhere from **5.2% to 14.9% for Channel A** and from **9.1% to 41.1% for Channel B**. These are called worst-case bounds. The ranges overlap, so the observed data by itself can't even promise that B beats A. To say anything, you need an explicit, defensible model of the missing outcomes.
+
 ## What we did
 
 1. **Explored the data and the gaps.** We looked at distributions and group balance, and mapped exactly where the data was missing.
@@ -52,18 +55,19 @@ Customers were assigned at random, but Channel B still ended up with older custo
 - **Channel B works better than Channel A.** Holding the customer profile constant, Channel B gives about **2.3 times the odds of a purchase** compared with Channel A. If everyone were contacted through Channel A, we'd expect about **5% to buy**. Through Channel B it would be roughly **11%**.
 - **Channel A was no better than not contacting people at all**, once customer differences were taken into account.
 - **The strongest predictor of buying was past behaviour.** Customers whose previous campaign was a success were about 12 times more likely (in odds) to buy again.
-- **The result is robust.** The simple approach (dropping incomplete rows) and the more rigorous approach (multiple imputation) give the same answer. Multiple imputation is slightly more precise because it uses all 11,304 customers.
+- **The winner is robust.** The simple approach (dropping incomplete rows) and the more rigorous approach (multiple imputation) agree on the comparison: the odds ratio is 0.44 in both. Multiple imputation is slightly more precise because it uses all 11,304 customers.
+- **But dropping rows got the numbers wrong.** The missing customers weren't like the ones we could see. In Channel A, they would have bought at an estimated **11.9%, about double the 5.7% we observed**, largely because many of them had said yes to a previous campaign (18% vs 3%). Across all groups, imputed customers bought at 9.8% vs 5.7% observed. This is the difference between a **contrast** (A vs B, which held steady) and a **level** (how many people each channel actually converts, which deleting rows understated).
 - **The honest caveat:** the conclusion survives moderate assumptions about the missing customers. If those customers behaved very differently by channel (in a direction that favours A), the advantage of B could stop being statistically significant. No method can fully rule that out using the observed data alone, so we tested it and reported it openly.
 
 ## What this means in practice
 
-If the business has to choose where to spend its marketing budget, the evidence points to **Channel B**. The data also suggests **Channel A may not be worth its cost** in its current form. More broadly, the project shows why "just drop the missing rows" can quietly distort a business decision. Here, the missing data hit the very group we were trying to evaluate.
+If the business has to choose where to spend its marketing budget, the evidence points to **Channel B**. The data also suggests **Channel A may not be worth its cost** in its current form. More broadly, the project shows why "just drop the missing rows" is a risky default. Here, the missing data hit the very group we were trying to evaluate. The shortcut happened to pick the right winner, but it undercounted buyers, and you only know it was "lucky" because you did the proper analysis.
 
 ---
 
 ## Methods and tools (for the technical reader)
 
-- **Missing-data mechanisms:** MCAR / MAR / MNAR assessment with a logistic model for the missingness indicator, chi-square tests and Welch's t-test
+- **Missing-data mechanisms:** MCAR / MAR / MNAR assessment with a logistic model for the missingness indicator, chi-square tests and Welch's t-test, plus worst-case bounds on purchase rates
 - **Complete-case analysis** with logistic regression, Wald and likelihood-ratio tests of the β₁ − β₂ contrast, Hosmer–Lemeshow, AUC, and inverse probability weighting (IPW) as a check
 - **Multiple imputation (MICE / FCS logistic, m = 20, proper imputation)** with an auxiliary variable (education) and a quadratic age term, pooled with **Rubin's rules**
 - **Imputation diagnostics:** fraction of missing information (FMI = 0.24), relative increase in variance (RIV = 0.31), relative efficiency (98.8%), stability across imputations

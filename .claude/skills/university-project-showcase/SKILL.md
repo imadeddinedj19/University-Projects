@@ -22,6 +22,10 @@ The user often uploads files straight to the repo root through GitHub's "Add fil
 
 Never invent or round a number that isn't in the report or the outputs. Wrong numbers on a public portfolio are worse than vague ones.
 
+Only claim what the data actually contains. Check the columns before agreeing to show something. In the first project, the user asked for purchase amounts and product breakdowns, but the outcome was a single yes/no for one product. The right move was to say so and propose what the data *could* show.
+
+Report what the advanced method actually changed, even when that's "not the headline". In the first project, multiple imputation gave the same A-vs-B answer as dropping rows. Its real value was that the raw data couldn't settle the question (overlapping bounds) and that dropping rows undercounted buyers. Keep the **contrast** (comparison between groups) separate from the **level** (each group's actual rate), because a method can leave one unchanged and shift the other. Don't let a post claim the method "changed the result" if it didn't, because a reader who opens the report will notice.
+
 ### 2. Organize the folder
 
 ```
@@ -32,7 +36,7 @@ Never invent or round a number that isn't in the report or the outputs. Wrong nu
 ├── Project_Report.pdf       ← no spaces in file names (they break links)
 ├── requirements.txt         ← from the actual imports
 ├── .gitignore               ← generated outputs (results/, checkpoints)
-└── images/                  ← the two visual cards
+└── images/                  ← the visual cards
 ```
 
 - **Folder name:** kebab-case and descriptive of the question, not the course code. For example `communication-channel-purchase-analysis`, not `aba-task-1b`.
@@ -96,29 +100,32 @@ something tangible ("5 vs 11 out of 100 customers") next to the technical figure
 - **Keep the tone confident and direct.** No hype, no "groundbreaking", no emojis.
 - **Write "we" for group work and "I" only in the "My part" line.**
 
-### 4. Make two visual cards
+### 4. Make three visual cards
 
-Two portrait cards (1080×1350, LinkedIn's 4:5 format) that tell the story in two beats:
+Three portrait cards (1080×1350, LinkedIn's 4:5 format) that tell the story in three beats: **problem → why the shortcut fails → answer**.
 
-1. **The twist / hidden problem.** Show why the naive approach fails. In the reference it's the share of missing outcomes per group, as a meter list.
-2. **The answer.** Show the main result in the most tangible form possible. In the reference it's "out of 100 customers, how many buy", as an icon array.
+1. **The hidden problem.** What makes the naive approach risky. In the reference it's the share of missing outcomes per group, as a meter list.
+2. **Why the shortcut fails (or what it misses).** Make the case for the proper method with evidence, not adjectives. In the reference it's worst-case bounds that overlap (range bars), plus a before/after pair of hero numbers: observed 5.7% vs imputed 11.9%.
+3. **The answer.** The main result in the most tangible form possible. In the reference it's "out of 100 customers, how many buy", as an icon array.
 
-Pick each chart form by the data's job. Hero numbers, meter lists and icon arrays work best for non-technical readers. Avoid anything that needs an axis explained. Load the `dataviz` skill before building the cards and run its palette validator. The defaults are blue `#257de0` and orange `#f47230`, with gray for a control/baseline group. Keep each entity the same color on both cards.
+If a project only supports two strong beats, make two. Never pad with a weak card.
+
+Pick each chart form by the data's job. Hero numbers, meter lists, range bars and icon arrays work best for non-technical readers. Avoid anything that needs an axis explained. Load the `dataviz` skill before building the cards and run its palette validator. The defaults are blue `#257de0` and orange `#f47230`, with gray for a control/baseline group. Keep each entity the same color on every card.
 
 Build them as HTML and screenshot them with Playwright:
 
 - `assets/base.css`: shared card styling (kicker, headline, subtitle, body, footer).
-- `assets/examples/meter-list-card.html` and `assets/examples/icon-array-card.html`: the reference cards. Copy them and change the text and values.
-- `assets/render.js`: `node render.js 2 card1.html card2.html` writes 2× PNGs next to the HTML.
+- `assets/examples/meter-list-card.html`, `range-bar-card.html` and `icon-array-card.html`: the reference cards, in story order 1, 2, 3. Copy them and change the text and values.
+- `assets/render.js`: `node render.js 2 card1.html card2.html card3.html` writes 2× PNGs next to the HTML.
 
 Card anatomy:
-- **Kicker:** "THE HIDDEN PROBLEM" / "THE ANSWER".
+- **Kicker:** "THE HIDDEN PROBLEM" / "WHY WE COULDN'T JUST …" / "THE ANSWER".
 - **Headline:** the takeaway as a sentence, not a topic label.
 - **Subtitle:** one sentence on what is shown and why it matters.
 - **The visual**, with every mark labelled in text (name and value).
-- **Footer:** the data source or method plus the key statistic, and "1 / 2".
+- **Footer:** the data source or method plus the key statistic, and "1 / 3".
 
-**Look at the rendered PNGs before delivering** and fix overflow, wrapping and crowding. Save them to `<project>/images/1-<topic>.png` and `2-<topic>.png`, embed them in the README under "In one sentence", and send them to the user.
+**Look at the rendered PNGs before delivering.** Dense cards overflow easily, so cut words before shrinking fonts. Save them to `<project>/images/1-<topic>.png`, `2-<topic>.png` and `3-<topic>.png`, embed them side by side (32% width each) in the README under "In one sentence", and send them to the user.
 
 ### 5. Draft the LinkedIn post
 
@@ -126,14 +133,14 @@ Give the post in the chat, ready to paste. Follow this structure:
 
 1. **Hook (1–2 lines):** the surprising or counter-intuitive part, not "I'm happy to share".
 2. **The question,** in one plain sentence.
-3. **The twist:** why the obvious approach would have misled you (matches card 1).
+3. **The twist:** why the obvious approach would have misled you (matches cards 1–2).
 4. **What we did:** 2–3 short lines, with one technique named and explained in a few words.
-5. **The result:** matches card 2, in tangible numbers.
+5. **The result:** matches card 3, in tangible numbers.
 6. **The lesson** that generalizes beyond the project (one line).
 7. **Credit:** teammates and course/university, and the user's own part.
 8. **Link to the project folder on GitHub,** then 3–5 hashtags.
 
-Aim for 150–250 words, short paragraphs and no emoji walls. Suggest tagging teammates, and attaching the cards as a carousel/multi-image post (card 1, then card 2).
+Aim for 150–250 words, short paragraphs and no emoji walls. Suggest tagging teammates, and attaching the cards as a carousel/multi-image post (cards in story order).
 
 ### 6. Pre-publish checklist (raise these with the user, don't block on them)
 
