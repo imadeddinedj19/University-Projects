@@ -4,4 +4,4 @@ A collection of projects from my studies in Advanced Analytics, Big Data and AI.
 
 | Project | Course | What it's about |
 |---|---|---|
-| [Does the communication channel change the chance of a purchase?](communication-channel-purchase-analysis/) | Advanced Business Analytics – Data Imputation Techniques (SGH) | Comparing two marketing channels when 12% of purchase outcomes are missing: logistic regression, multiple imputation and sensitivity analysis in Python |
+| [Does the communication channel change the chance of a purchase?](communication-channel-purchase-analysis/) | Advanced Business Analytics – Data Imputation Techniques (SGH) | Why missing data matters: comparing two marketing channels when 1 in 8 purchase outcomes is unknown (and the gaps hit the likeliest buyers). Logistic regression, multiple imputation and sensitivity analysis in Python |
