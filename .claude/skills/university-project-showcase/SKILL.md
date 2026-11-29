@@ -95,7 +95,6 @@ something tangible ("5 vs 11 out of 100 customers") next to the technical figure
 - **Always include the honest caveat.** Showing where your result could break reads as maturity, not weakness.
 - **Keep the tone confident and direct.** No hype, no "groundbreaking", no emojis.
 - **Write "we" for group work and "I" only in the "My part" line.**
-- **Use colons or parentheses for asides.** The user prefers them over em-dashes in prose.
 
 ### 4. Make two visual cards
 
