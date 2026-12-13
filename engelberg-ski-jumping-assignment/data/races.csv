@@ -1,0 +1,283 @@
+race_id,date,event,season,event_id,place
+4695,2016-11-25,Individual Large Hill,2017,39326,Ruka
+4696,2016-11-26,Individual Large Hill,2017,39326,Ruka
+4699,2016-12-04,Individual Large Hill,2017,39327,Klingenthal
+4701,2016-12-10,Individual Large Hill,2017,40652,Lillehammer
+4702,2016-12-11,Individual Large Hill,2017,40652,Lillehammer
+4704,2016-12-17,Individual Large Hill,2017,39329,Engelberg
+4705,2016-12-18,Individual Large Hill,2017,39329,Engelberg
+4707,2016-12-30,Individual Large Hill,2017,39330,Oberstdorf
+4709,2017-01-01,Individual Large Hill,2017,39331,Garmisch-Partenkirchen
+4711,2017-01-04,Individual Large Hill,2017,39332,Innsbruck
+4713,2017-01-06,Individual Large Hill,2017,39333,Bischofshofen
+4715,2017-01-14,Individual Large Hill,2017,39334,Wisla
+4716,2017-01-15,Individual Large Hill,2017,39334,Wisla
+4719,2017-01-22,Individual Large Hill,2017,39335,Zakopane
+4722,2017-01-29,Individual Large Hill,2017,39336,Willingen
+4724,2017-02-04,Individual Flying Hill,2017,39337,Oberstdorf
+4725,2017-02-05,Individual Flying Hill,2017,39337,Oberstdorf
+4727,2017-02-11,Individual Large Hill,2017,39338,Sapporo
+4728,2017-02-12,Individual Large Hill,2017,39338,Sapporo
+4730,2017-02-15,Individual Large Hill,2017,39339,PyeongChang
+4731,2017-02-16,Individual Normal Hill,2017,39339,PyeongChang
+4734,2017-03-12,Individual Large Hill,2017,39340,Oslo
+4738,2017-03-16,Individual Large Hill,2017,39342,Trondheim
+4741,2017-03-19,Individual Flying Hill,2017,39343,Vikersund
+4743,2017-03-24,Individual Flying Hill,2017,39344,Planica
+4745,2017-03-26,Individual Flying Hill,2017,39344,Planica
+5001,2017-11-19,Individual Large Hill,2018,41223,Wisla
+4916,2017-11-26,Individual Large Hill,2018,41060,Ruka
+4918,2017-12-02,Individual Large Hill,2018,41061,Nizhny Tagil
+4919,2017-12-03,Individual Large Hill,2018,41061,Nizhny Tagil
+4922,2017-12-10,Individual Large Hill,2018,41062,Titisee-Neustadt
+4924,2017-12-16,Individual Large Hill,2018,41063,Engelberg
+4925,2017-12-17,Individual Large Hill,2018,41063,Engelberg
+4927,2017-12-30,Individual Large Hill,2018,41064,Oberstdorf
+4929,2018-01-01,Individual Large Hill,2018,41065,Garmisch-Partenkirchen
+4931,2018-01-04,Individual Large Hill,2018,41066,Innsbruck
+4933,2018-01-06,Individual Large Hill,2018,41067,Bischofshofen
+4935,2018-01-13,Individual Flying Hill,2018,41068,Tauplitz/ Bad Mitterndorf
+4945,2018-01-28,Individual Large Hill,2018,41071,Zakopane
+4947,2018-02-03,Individual Large Hill,2018,41072,Willingen
+4948,2018-02-04,Individual Large Hill,2018,41072,Willingen
+5009,2018-03-04,Individual Large Hill,2018,41073,Lahti
+5002,2018-03-11,Individual Large Hill,2018,41074,Oslo
+4952,2018-03-13,Individual Large Hill,2018,41075,Lillehammer
+4957,2018-03-18,Individual Flying Hill,2018,41077,Vikersund
+4959,2018-03-23,Individual Flying Hill,2018,41078,Planica
+4961,2018-03-25,Individual Flying Hill,2018,41078,Planica
+5229,2018-11-18,Individual Large Hill,2019,43163,Wisla
+5231,2018-11-24,Individual Large Hill,2019,43164,Ruka
+5232,2018-11-25,Individual Large Hill,2019,43164,Ruka
+5234,2018-12-01,Individual Large Hill,2019,43165,Nizhny Tagil
+5235,2018-12-02,Individual Large Hill,2019,43165,Nizhny Tagil
+5237,2018-12-15,Individual Large Hill,2019,43166,Engelberg
+5238,2018-12-16,Individual Large Hill,2019,43166,Engelberg
+5240,2018-12-30,Individual Large Hill,2019,43167,Oberstdorf
+5242,2019-01-01,Individual Large Hill,2019,43168,Garmisch-Partenkirchen
+5244,2019-01-04,Individual Large Hill,2019,43169,Innsbruck
+5246,2019-01-06,Individual Large Hill,2019,43171,Bischofshofen
+5342,2019-01-12,Individual Large Hill,2019,43357,Val di Fiemme
+5343,2019-01-13,Individual Large Hill,2019,43357,Val di Fiemme
+5250,2019-01-20,Individual Large Hill,2019,43172,Zakopane
+5252,2019-01-26,Individual Large Hill,2019,43174,Sapporo
+5253,2019-01-27,Individual Large Hill,2019,43174,Sapporo
+5254,2019-02-01,Individual Flying Hill,2019,43175,Oberstdorf
+5255,2019-02-02,Individual Flying Hill,2019,43175,Oberstdorf
+5256,2019-02-03,Individual Flying Hill,2019,43175,Oberstdorf
+5259,2019-02-10,Individual Large Hill,2019,43176,Lahti
+5261,2019-02-16,Individual Large Hill,2019,43177,Willingen
+5262,2019-02-17,Individual Large Hill,2019,43177,Willingen
+5265,2019-03-10,Individual Large Hill,2019,43178,Oslo
+5372,2019-03-12,Individual Large Hill,2019,43781,Lillehammer
+5269,2019-03-14,Individual Large Hill,2019,43180,Trondheim
+5272,2019-03-17,Individual Flying Hill,2019,43181,Vikersund
+5275,2019-03-22,Individual Flying Hill,2019,43182,Planica
+5277,2019-03-24,Individual Flying Hill,2019,43182,Planica
+5550,2019-11-24,Individual Large Hill,2020,45214,Wisla
+5552,2019-11-30,Individual Large Hill,2020,45215,Ruka
+5555,2019-12-07,Individual Large Hill,2020,45216,Nizhny Tagil
+5556,2019-12-08,Individual Large Hill,2020,45216,Nizhny Tagil
+5559,2019-12-15,Individual Large Hill,2020,45200,Klingenthal
+5561,2019-12-21,Individual Large Hill,2020,45217,Engelberg
+5562,2019-12-22,Individual Large Hill,2020,45217,Engelberg
+5564,2019-12-29,Individual Large Hill,2020,45218,Oberstdorf
+5566,2020-01-01,Individual Large Hill,2020,45219,Garmisch-Partenkirchen
+5568,2020-01-04,Individual Large Hill,2020,45220,Innsbruck
+5570,2020-01-06,Individual Large Hill,2020,45221,Bischofshofen
+5573,2020-01-11,Individual Normal Hill,2020,45223,Val di Fiemme
+5574,2020-01-12,Individual Normal Hill,2020,45223,Val di Fiemme
+5576,2020-01-18,Individual Large Hill,2020,45224,Titisee-Neustadt
+5577,2020-01-19,Individual Large Hill,2020,45224,Titisee-Neustadt
+5580,2020-01-26,Individual Large Hill,2020,45225,Zakopane
+5582,2020-02-01,Individual Large Hill,2020,45226,Sapporo
+5583,2020-02-02,Individual Large Hill,2020,45226,Sapporo
+5585,2020-02-08,Individual Large Hill,2020,45227,Willingen
+5588,2020-02-15,Individual Flying Hill,2020,45228,Tauplitz/ Bad Mitterndorf
+5589,2020-02-16,Individual Flying Hill,2020,45228,Tauplitz/ Bad Mitterndorf
+5653,2020-02-21,Individual Normal Hill,2020,45348,Rasnov
+5654,2020-02-22,Individual Normal Hill,2020,45348,Rasnov
+5590,2020-02-28,Individual Large Hill,2020,45229,Lahti
+5592,2020-03-01,Individual Large Hill,2020,45229,Lahti
+5597,2020-03-09,Individual Large Hill,2020,45208,Lillehammer
+5598,2020-03-10,Individual Large Hill,2020,45208,Lillehammer
+5788,2020-11-22,Individual Large Hill,2021,47181,Wisla
+5789,2020-11-28,Individual Large Hill,2021,47182,Ruka
+5790,2020-11-29,Individual Large Hill,2021,47182,Ruka
+5791,2020-12-05,Individual Large Hill,2021,47183,Nizhny Tagil
+5792,2020-12-06,Individual Large Hill,2021,47183,Nizhny Tagil
+5793,2020-12-19,Individual Large Hill,2021,47184,Engelberg
+5794,2020-12-20,Individual Large Hill,2021,47184,Engelberg
+5849,2020-12-29,Individual Large Hill,2021,47185,Oberstdorf
+5853,2021-01-03,Individual Large Hill,2021,47187,Innsbruck
+5855,2021-01-06,Individual Large Hill,2021,47188,Bischofshofen
+5795,2021-01-09,Individual Large Hill,2021,47189,Titisee-Neustadt
+5796,2021-01-10,Individual Large Hill,2021,47189,Titisee-Neustadt
+5798,2021-01-17,Individual Large Hill,2021,47190,Zakopane
+5800,2021-01-24,Individual Large Hill,2021,47191,Lahti
+5802,2021-01-30,Individual Large Hill,2021,47192,Willingen
+5803,2021-01-31,Individual Large Hill,2021,47192,Willingen
+6013,2021-02-06,Individual Large Hill,2021,48679,Klingenthal
+6014,2021-02-07,Individual Large Hill,2021,48679,Klingenthal
+6016,2021-02-13,Individual Large Hill,2021,48691,Zakopane
+6017,2021-02-14,Individual Large Hill,2021,48691,Zakopane
+5809,2021-02-19,Individual Normal Hill,2021,47195,Rasnov
+5882,2021-03-25,Individual Flying Hill,2021,47200,Planica
+5821,2021-03-26,Individual Flying Hill,2021,47200,Planica
+5823,2021-03-28,Individual Flying Hill,2021,47200,Planica
+6215,2021-11-20,Individual Large Hill,2022,49415,Nizhny Tagil
+6216,2021-11-21,Individual Large Hill,2022,49415,Nizhny Tagil
+6218,2021-11-27,Individual Large Hill,2022,49416,Ruka
+6219,2021-11-28,Individual Large Hill,2022,49416,Ruka
+6222,2021-12-05,Individual Large Hill,2022,49417,Wisla
+6224,2021-12-11,Individual Large Hill,2022,49418,Klingenthal
+6225,2021-12-12,Individual Large Hill,2022,49418,Klingenthal
+6227,2021-12-18,Individual Large Hill,2022,49419,Engelberg
+6228,2021-12-19,Individual Large Hill,2022,49419,Engelberg
+6231,2021-12-29,Individual Large Hill,2022,49421,Oberstdorf
+6233,2022-01-01,Individual Large Hill,2022,49422,Garmisch-Partenkirchen
+6385,2022-01-05,Individual Large Hill,2022,49424,Bischofshofen
+6237,2022-01-06,Individual Large Hill,2022,49424,Bischofshofen
+6239,2022-01-08,Individual Large Hill,2022,49425,Bischofshofen
+6243,2022-01-16,Individual Large Hill,2022,49426,Zakopane
+6383,2022-01-22,Individual Large Hill,2022,51057,Titisee-Neustadt
+6384,2022-01-23,Individual Large Hill,2022,51057,Titisee-Neustadt
+6249,2022-01-29,Individual Large Hill,2022,49406,Willingen
+6250,2022-01-30,Individual Large Hill,2022,49406,Willingen
+6251,2022-02-25,Individual Large Hill,2022,49428,Lahti
+6253,2022-02-27,Individual Large Hill,2022,49428,Lahti
+6255,2022-03-03,Individual Large Hill,2022,49408,Lillehammer
+6256,2022-03-05,Individual Large Hill,2022,49409,Oslo
+6257,2022-03-06,Individual Large Hill,2022,49409,Oslo
+6261,2022-03-19,Individual Flying Hill,2022,49429,Oberstdorf
+6262,2022-03-20,Individual Flying Hill,2022,49429,Oberstdorf
+6264,2022-03-25,Individual Flying Hill,2022,49430,Planica
+6266,2022-03-27,Individual Flying Hill,2022,49430,Planica
+6453,2022-11-05,Individual Large Hill,2023,51518,Wisla
+6455,2022-11-06,Individual Large Hill,2023,51518,Wisla
+6457,2022-11-26,Individual Large Hill,2023,51520,Ruka
+6459,2022-11-27,Individual Large Hill,2023,51520,Ruka
+6461,2022-12-09,Individual Large Hill,2023,51521,Titisee Neustadt
+6463,2022-12-11,Individual Large Hill,2023,51521,Titisee Neustadt
+6465,2022-12-17,Individual Large Hill,2023,51522,Engelberg
+6467,2022-12-18,Individual Large Hill,2023,51522,Engelberg
+6470,2022-12-29,Individual Large Hill,2023,51524,Oberstdorf
+6472,2023-01-01,Individual Large Hill,2023,51525,Garmisch-Partenkirchen
+6474,2023-01-04,Individual Large Hill,2023,51526,Innsbruck
+6476,2023-01-06,Individual Large Hill,2023,51527,Bischofshofen
+6478,2023-01-15,Individual Large Hill,2023,51528,Zakopane
+6481,2023-01-20,Individual Large Hill,2023,51529,Sapporo
+6483,2023-01-21,Individual Large Hill,2023,51529,Sapporo
+6485,2023-01-22,Individual Large Hill,2023,51529,Sapporo
+6487,2023-01-28,Individual Flying Hill,2023,51530,Kulm Mitterndorf
+6489,2023-01-29,Individual Flying Hill,2023,51530,Kulm Mitterndorf
+6492,2023-02-04,Individual Large Hill,2023,51531,Willingen
+6494,2023-02-05,Individual Large Hill,2023,51531,Willingen
+6687,2023-02-11,Individual Large Hill,2023,52829,Lake Placid
+6689,2023-02-12,Individual Large Hill,2023,52829,Lake Placid
+6500,2023-02-18,Individual Normal Hill,2023,51534,Rasnov
+6504,2023-03-11,Individual Large Hill,2023,51535,Oslo
+6506,2023-03-12,Individual Large Hill,2023,51535,Oslo
+6509,2023-03-14,Individual Large Hill,2023,51537,Lillehammer
+6599,2023-03-16,Individual Large Hill,2023,51537,Lillehammer
+6513,2023-03-18,Individual Flying Hill,2023,51540,Vikersund
+6515,2023-03-19,Individual Flying Hill,2023,51540,Vikersund
+6518,2023-03-26,Individual Large Hill,2023,51543,Lahti
+6520,2023-04-01,Individual Flying Hill,2023,51544,Planica
+6523,2023-04-02,Individual Flying Hill,2023,51544,Planica
+6824,2023-11-25,Individual Large Hill,2024,53729,Ruka
+6826,2023-11-26,Individual Large Hill,2024,53729,Ruka
+6820,2023-12-02,Individual Normal Hill,2024,53728,Lillehammer
+6822,2023-12-03,Individual Large Hill,2024,53728,Lillehammer
+6828,2023-12-09,Individual Large Hill,2024,53730,Klingenthal
+6830,2023-12-10,Individual Large Hill,2024,53730,Klingenthal
+6836,2023-12-16,Individual Large Hill,2024,53731,Engelberg
+6838,2023-12-17,Individual Large Hill,2024,53731,Engelberg
+6841,2023-12-29,Individual Large Hill,2024,53733,Oberstdorf
+6845,2024-01-03,Individual Large Hill,2024,53735,Innsbruck
+6847,2024-01-06,Individual Large Hill,2024,53736,Bischofshofen
+6854,2024-01-14,Individual Large Hill,2024,53739,Wisla
+6859,2024-01-21,Individual Large Hill,2024,53741,Zakopane
+6880,2024-02-03,Individual Large Hill,2024,53746,Willingen
+6884,2024-02-04,Individual Large Hill,2024,53746,Willingen
+6893,2024-02-10,Individual Large Hill,2024,53749,Lake Placid
+6896,2024-02-11,Individual Large Hill,2024,53749,Lake Placid
+6898,2024-02-17,Individual Large Hill,2024,53750,Sapporo
+6900,2024-02-18,Individual Large Hill,2024,53750,Sapporo
+6903,2024-02-24,Individual Flying Hill,2024,53754,Oberstdorf
+6905,2024-02-25,Individual Flying Hill,2024,53754,Oberstdorf
+7065,2024-03-01,Individual Large Hill,2024,53756,Lahti
+6909,2024-03-03,Individual Large Hill,2024,53756,Lahti
+6914,2024-03-09,Individual Large Hill,2024,53757,Oslo
+6918,2024-03-10,Individual Large Hill,2024,53757,Oslo
+6922,2024-03-12,Individual Normal Hill,2024,53758,Trondheim
+6926,2024-03-13,Individual Large Hill,2024,53758,Trondheim
+6929,2024-03-17,Individual Flying Hill,2024,53759,Vikersund
+6931,2024-03-17,Individual Flying Hill,2024,53759,Vikersund
+6934,2024-03-22,Individual Flying Hill,2024,53760,Planica
+6937,2024-03-24,Individual Flying Hill,2024,53760,Planica
+7146,2024-11-23,Individual Large Hill,2025,55867,Lillehammer
+7148,2024-11-24,Individual Large Hill,2025,55867,Lillehammer
+7154,2024-11-30,Individual Large Hill,2025,55868,Ruka
+7156,2024-12-01,Individual Large Hill,2025,55868,Ruka
+7158,2024-12-07,Individual Large Hill,2025,55869,Wisla
+7160,2024-12-08,Individual Large Hill,2025,55869,Wisla
+7162,2024-12-14,Individual Large Hill,2025,55870,Titisee-Neustadt
+7165,2024-12-15,Individual Large Hill,2025,55870,Titisee-Neustadt
+7173,2024-12-21,Individual Large Hill,2025,55872,Engelberg
+7177,2024-12-22,Individual Large Hill,2025,55872,Engelberg
+7179,2024-12-29,Individual Large Hill,2025,55873,Oberstdorf
+7182,2025-01-01,Individual Large Hill,2025,55875,Garmisch-Partenkirchen
+7184,2025-01-04,Individual Large Hill,2025,55876,Innsbruck
+7186,2025-01-06,Individual Large Hill,2025,55877,Bischofshofen
+7210,2025-01-19,Individual Large Hill,2025,55890,Zakopane
+7212,2025-01-25,Individual Flying Hill,2025,55891,Oberstdorf
+7214,2025-01-26,Individual Flying Hill,2025,55891,Oberstdorf
+7217,2025-02-01,Individual Large Hill,2025,55892,Willingen
+7221,2025-02-02,Individual Large Hill,2025,55892,Willingen
+7226,2025-02-08,Individual Large Hill,2025,55893,Lake Placid
+7230,2025-02-09,Individual Large Hill,2025,55893,Lake Placid
+7232,2025-02-15,Individual Large Hill,2025,55894,Sapporo
+7234,2025-02-16,Individual Large Hill,2025,55894,Sapporo
+7246,2025-03-13,Individual Large Hill,2025,55897,Oslo
+7250,2025-03-15,Individual Flying Hill,2025,55899,Vikersund
+7256,2025-03-16,Individual Flying Hill,2025,55899,Vikersund
+7262,2025-03-22,Individual Large Hill,2025,55900,Lahti
+7266,2025-03-28,Individual Flying Hill,2025,55901,Planica
+7271,2025-03-30,Individual Flying Hill,2025,55901,Planica
+7462,2025-11-22,Individual Large Hill,2026,58076,Lillehammer
+7466,2025-11-23,Individual Large Hill,2026,58076,Lillehammer
+7468,2025-11-25,Individual Normal Hill,2026,58077,Falun
+7470,2025-11-26,Individual Large Hill,2026,58077,Falun
+7476,2025-11-29,Individual Large Hill,2026,58078,Ruka
+7484,2025-12-06,Individual Large Hill,2026,58079,Wisla
+7486,2025-12-07,Individual Large Hill,2026,58079,Wisla
+7624,2025-12-13,Individual Large Hill,2026,58645,Klingenthal
+7629,2025-12-14,Individual Large Hill,2026,58645,Klingenthal
+7495,2025-12-20,Individual Large Hill,2026,58081,Engelberg
+7499,2025-12-21,Individual Large Hill,2026,58081,Engelberg
+7501,2025-12-29,Individual Large Hill,2026,58086,Oberstdorf
+7503,2026-01-01,Individual Large Hill,2026,58088,Garmisch-Partenkirchen
+7505,2026-01-04,Individual Large Hill,2026,58093,Innsbruck
+7507,2026-01-06,Individual Large Hill,2026,58098,Bischofshofen
+7511,2026-01-11,Individual Large Hill,2026,58104,Zakopane
+7513,2026-01-17,Individual Large Hill,2026,58105,Sapporo
+7515,2026-01-18,Individual Large Hill,2026,58105,Sapporo
+7523,2026-01-31,Individual Large Hill,2026,58107,Willingen
+7527,2026-02-01,Individual Large Hill,2026,58107,Willingen
+7553,2026-02-28,Individual Flying Hill,2026,58132,Kulm
+7555,2026-03-01,Individual Flying Hill,2026,58132,Kulm
+7720,2026-03-06,Individual Large Hill,2026,58134,Lahti
+7559,2026-03-07,Individual Large Hill,2026,58134,Lahti
+7567,2026-03-14,Individual Large Hill,2026,58135,Oslo
+7571,2026-03-15,Individual Large Hill,2026,58135,Oslo
+7574,2026-03-21,Individual Flying Hill,2026,58136,Vikersund
+7579,2026-03-27,Individual Flying Hill,2026,58137,Planica
+7582,2026-03-29,Individual Flying Hill,2026,58137,Planica
+7795,2026-11-21,Individual Large Hill,2027,63024,Lillehammer
+7797,2026-11-22,Individual Large Hill,2027,63024,Lillehammer
+7802,2026-11-28,Individual Large Hill,2027,63025,Ruka
+7803,2026-11-29,Individual Large Hill,2027,63025,Ruka
+7805,2026-12-05,Individual Large Hill,2027,63026,Wisla
+7806,2026-12-06,Individual Large Hill,2027,63026,Wisla
+7810,2026-12-12,Individual Large Hill,2027,63027,Titisee-Neustadt
